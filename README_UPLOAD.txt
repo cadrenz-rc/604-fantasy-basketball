@@ -1,18 +1,37 @@
-THE 604 LEAGUE | NOVEMBER 15 AWARDS DISPLAY FIX v57
+THE 604 LEAGUE — NOVEMBER 30, 2026 UPDATE (WEEKS 5 & 6)
 
-Problem fixed: previous homepage league-ui.js omitted all 3 November 15 awards; daily-awards.html already referenced them but had stale cached script URLs.
+Upload these files to the ROOT of cadrenz-rc/604-fantasy-basketball, preserving names:
+ index.html
+ standings.html
+ transactions.html
+ player-history.html
+ daily-awards.html
+ season-data.js
+ awards-archive-ui.js
+ matchup-previews.html
+ recent-moves.js
+ nov13-updates.js
+ week4-archive.html
 
-Upload exactly the following THREE files to the ROOT of cadrenz-rc/604-fantasy-basketball/main:
-  league-ui.js
-  nov13-updates.js
-  daily-awards.html
+Keep all other files already in GitHub. DO NOT DELETE your other files, media, logos,
+Firebase configuration, workflows, trade centre, draft board, or existing transactions-data.js.
 
-IMPORTANT: ONE MANUAL HOME PAGE CHANGE ALSO REQUIRED
-Go to https://github.com/cadrenz-rc/604-fantasy-basketball/edit/main/index.html
-At the bottom, change <script src="league-ui.js?v=52"></script> to <script src="league-ui.js?v=57"></script>
-Commit that change. This is necessary to bypass the older cached homepage JavaScript.
+The home page intentionally replaces the outdated homepage layout with Week 6 final results
+first, Week 6 standings, a collapsed Week 5 archive, and recent transaction activity.
+Daily Stud/Dud/Stream awards are PAUSED, but earlier winners remain in the archive.
 
-NOTE: Other files bundled here are unnecessary for this award-only repair; only the three files above need uploading.
-The November 15 award entries are: Stud Luka Doncic (gamefaceon), Dud Brandon Miller (TribuWakwak), Stream Kelly Oubre Jr. (Jthrust).
-The earlier November 12-14 award entries and Week 4 homepage recap are preserved.
-The existing site design and video are not changed.
+Transactions: the existing base transactions-data.js and nov13-updates.js are merged in
+browser memory with recent-moves.js. New completed trades are separated from pickups.
+One November 18 trade was vetoed and IS NOT included as a completed trade.
+
+IMPORTANT: Files are root-level, NOT inside a folder. To deploy on GitHub, extract the ZIP,
+select all website files, upload to /upload/main and commit.
+
+Source: screenshots supplied by the commissioner November 30, 2026. No live Yahoo API sync.
+A few transaction screenshots show pagination; this is only the provided manually captured
+history, not a claim that every Yahoo transaction is included.
+
+Week 7 schedule was not supplied. No Week 7 opponents or scores were invented.
+Other existing pages (trade-centre.html and teams.html) remain untouched; they may retain
+older commentary. Current results and transactions are on the new homepage, Standings,
+Matchups, Transactions and Player History pages. The Trade Centre remains intact.
