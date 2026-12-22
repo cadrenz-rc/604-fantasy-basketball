@@ -1,4 +1,1052 @@
+// The 604 League — single source for transactions, trades and vetoed trades.
+// Consolidated December 21, 2026 from transactions-data.js + nov13-updates.js + recent-moves.js,
+// plus Yahoo league 4982 moves through December 21, 2026. All times Pacific.
+window.leagueDataUpdated="2026-12-21";
 window.leagueTransactions=[
+  {
+    "date": "2026-12-21 15:43",
+    "team": "Coach Carter's Bench Players",
+    "added": "Tre Jones",
+    "dropped": "Sam Hauser"
+  },
+  {
+    "date": "2026-12-21 15:14",
+    "team": "#WEMB-VP",
+    "added": "Julian Champagnie",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-21 14:02",
+    "team": "Jthrust",
+    "added": null,
+    "dropped": "Goga Bitadze"
+  },
+  {
+    "date": "2026-12-21 12:29",
+    "team": "Strategist",
+    "added": "Robert Williams III",
+    "dropped": "Christian Anderson Jr."
+  },
+  {
+    "date": "2026-12-21 11:43",
+    "team": "Lakay xt16n",
+    "added": "Dereck Lively II",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-21 11:08",
+    "team": "Neil😎",
+    "added": "Brook Lopez",
+    "dropped": "Jalen Smith"
+  },
+  {
+    "date": "2026-12-21 00:46",
+    "team": "Money Back Guaranteed",
+    "added": "Ja'Kobe Walter",
+    "dropped": "De'Andre Hunter"
+  },
+  {
+    "date": "2026-12-20 18:39",
+    "team": "GWA₱o",
+    "added": "Nikola Vučević",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-20 17:49",
+    "team": "#WEMB-VP",
+    "added": null,
+    "dropped": "Jordan Poole"
+  },
+  {
+    "date": "2026-12-20 16:14",
+    "team": "Coach Carter's Bench Players",
+    "added": "Sam Hauser",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-20 10:12",
+    "team": "Tree Planters",
+    "added": "Ace Bailey",
+    "dropped": "Ajay Mitchell"
+  },
+  {
+    "date": "2026-12-20 09:55",
+    "team": "Money Back Guaranteed",
+    "added": "De'Andre Hunter",
+    "dropped": "Scoot Henderson"
+  },
+  {
+    "date": "2026-12-20 09:53",
+    "team": "GWA₱o",
+    "added": "Aaron Gordon",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-20 09:52",
+    "team": "GWA₱o",
+    "added": "Alex Caruso",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-20 09:52",
+    "team": "GWA₱o",
+    "added": null,
+    "dropped": "Jeremiah Fears"
+  },
+  {
+    "date": "2026-12-20 00:54",
+    "team": "Adobar91",
+    "added": "Zach Edey",
+    "dropped": "Joan Beringer"
+  },
+  {
+    "date": "2026-12-19 11:23",
+    "team": "Strategist",
+    "added": "Jared McCain",
+    "dropped": "Jakob Poeltl"
+  },
+  {
+    "date": "2026-12-19 08:14",
+    "team": "Adobar91",
+    "added": "Grayson Allen",
+    "dropped": "Kris Dunn"
+  },
+  {
+    "date": "2026-12-19 00:55",
+    "team": "Jthrust",
+    "added": "Alex Sarr",
+    "dropped": "Isaiah Joe"
+  },
+  {
+    "date": "2026-12-19 00:40",
+    "team": "GWA₱o",
+    "added": null,
+    "dropped": "Yves Missi"
+  },
+  {
+    "date": "2026-12-18 22:51",
+    "team": "Strategist",
+    "added": "Christian Anderson Jr.",
+    "dropped": "Zach Edey"
+  },
+  {
+    "date": "2026-12-18 15:43",
+    "team": "Tree Planters",
+    "added": "Maxime Raynaud",
+    "dropped": "Ace Bailey"
+  },
+  {
+    "date": "2026-12-18 15:29",
+    "team": "Philly in 3",
+    "added": "Collin Murray-Boyles",
+    "dropped": "Zaccharie Risacher"
+  },
+  {
+    "date": "2026-12-18 13:06",
+    "team": "Strategist",
+    "added": "Tristan da Silva",
+    "dropped": "Obi Toppin"
+  },
+  {
+    "date": "2026-12-18 02:04",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Aaron Wiggins"
+  },
+  {
+    "date": "2026-12-17 15:25",
+    "team": "Strategist",
+    "added": "Obi Toppin",
+    "dropped": "Alex Sarr"
+  },
+  {
+    "date": "2026-12-17 15:21",
+    "team": "Lakay xt16n",
+    "added": "DeMar DeRozan",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-17 00:39",
+    "team": "Money Back Guaranteed",
+    "added": "Aaron Wiggins",
+    "dropped": "Brice Sensabaugh"
+  },
+  {
+    "date": "2026-12-16 19:20",
+    "team": "Lakay xt16n",
+    "added": "Jalen Green",
+    "dropped": "Charles Bassey"
+  },
+  {
+    "date": "2026-12-16 15:31",
+    "team": "Lakay xt16n",
+    "added": null,
+    "dropped": "Tre Jones"
+  },
+  {
+    "date": "2026-12-16 15:25",
+    "team": "Philly in 3",
+    "added": "Zaccharie Risacher",
+    "dropped": "Aaron Gordon"
+  },
+  {
+    "date": "2026-12-16 09:06",
+    "team": "Jthrust",
+    "added": "Goga Bitadze",
+    "dropped": "Collin Murray-Boyles"
+  },
+  {
+    "date": "2026-12-16 07:52",
+    "team": "Coach Carter's Bench Players",
+    "added": "Baylor Scheierman",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-15 08:01",
+    "team": "Coach Carter's Bench Players",
+    "added": null,
+    "dropped": "Danny Wolf"
+  },
+  {
+    "date": "2026-12-15 06:21",
+    "team": "Philly in 3",
+    "added": "Aaron Gordon",
+    "dropped": "Precious Achiuwa"
+  },
+  {
+    "date": "2026-12-14 20:37",
+    "team": "Lakay xt16n",
+    "added": "Mikel Brown Jr.",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-14 15:30",
+    "team": "Neil😎",
+    "added": "Quentin Grimes",
+    "dropped": "Alex Caruso"
+  },
+  {
+    "date": "2026-12-14 05:22",
+    "team": "Adobar91",
+    "added": "Rui Hachimura",
+    "dropped": "Jaylen Wells"
+  },
+  {
+    "date": "2026-12-14 05:19",
+    "team": "Adobar91",
+    "added": "Aaron Nesmith",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-14 00:57",
+    "team": "Lakay xt16n",
+    "added": "Dillon Brooks",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-14 00:52",
+    "team": "Money Back Guaranteed",
+    "added": "Scoot Henderson",
+    "dropped": "Brook Lopez"
+  },
+  {
+    "date": "2026-12-14 00:43",
+    "team": "Money Back Guaranteed",
+    "added": "Cameron Johnson",
+    "dropped": "Tristan da Silva"
+  },
+  {
+    "date": "2026-12-13 23:29",
+    "team": "Lakay xt16n",
+    "added": null,
+    "dropped": "Jalen Green"
+  },
+  {
+    "date": "2026-12-13 23:28",
+    "team": "Lakay xt16n",
+    "added": null,
+    "dropped": "Terrence Shannon Jr."
+  },
+  {
+    "date": "2026-12-13 17:50",
+    "team": "Philly in 3",
+    "added": "Precious Achiuwa",
+    "dropped": "Keegan Murray"
+  },
+  {
+    "date": "2026-12-13 10:57",
+    "team": "Coach Carter's Bench Players",
+    "added": "Danny Wolf",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-12 15:19",
+    "team": "Jthrust",
+    "added": "Kevin Porter Jr.",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-12 00:56",
+    "team": "Philly in 3",
+    "added": null,
+    "dropped": "Kris Murray"
+  },
+  {
+    "date": "2026-12-12 00:56",
+    "team": "Adobar91",
+    "added": null,
+    "dropped": "Klay Thompson"
+  },
+  {
+    "date": "2026-12-08 18:15",
+    "team": "Philly in 3",
+    "added": "Kris Murray",
+    "dropped": "Allen Graves"
+  },
+  {
+    "date": "2026-12-08 11:19",
+    "team": "Strategist",
+    "added": "Zach Edey",
+    "dropped": "Meleek Thomas"
+  },
+  {
+    "date": "2026-12-08 08:25",
+    "team": "Tree Planters",
+    "added": "Kingston Flemings",
+    "dropped": "Scoot Henderson"
+  },
+  {
+    "date": "2026-12-07 14:49",
+    "team": "Philly in 3",
+    "added": "Allen Graves",
+    "dropped": "PJ Washington"
+  },
+  {
+    "date": "2026-12-07 02:46",
+    "team": "Lakay xt16n",
+    "added": "Jalen Green",
+    "dropped": "Rui Hachimura"
+  },
+  {
+    "date": "2026-12-06 19:30",
+    "team": "TribuWakwak",
+    "added": null,
+    "dropped": "Zach Edey"
+  },
+  {
+    "date": "2026-12-06 06:58",
+    "team": "Money Back Guaranteed",
+    "added": "Tristan da Silva",
+    "dropped": "Grayson Allen"
+  },
+  {
+    "date": "2026-12-06 06:17",
+    "team": "Neil😎",
+    "added": "Matisse Thybulle",
+    "dropped": "Dillon Brooks"
+  },
+  {
+    "date": "2026-12-06 00:01",
+    "team": "Lakay xt16n",
+    "added": "Rui Hachimura",
+    "dropped": "Paul Reed"
+  },
+  {
+    "date": "2026-12-05 14:05",
+    "team": "Lakay xt16n",
+    "added": null,
+    "dropped": "Duncan Robinson"
+  },
+  {
+    "date": "2026-12-04 07:42",
+    "team": "Neil😎",
+    "added": "Dillon Brooks",
+    "dropped": "Sam Merrill"
+  },
+  {
+    "date": "2026-12-03 20:00",
+    "team": "Jthrust",
+    "added": null,
+    "dropped": "Kevin Porter Jr."
+  },
+  {
+    "date": "2026-12-03 16:08",
+    "team": "Strategist",
+    "added": "Meleek Thomas",
+    "dropped": "Ousmane Dieng"
+  },
+  {
+    "date": "2026-12-03 12:49",
+    "team": "Money Back Guaranteed",
+    "added": "Brice Sensabaugh",
+    "dropped": "Luguentz Dort"
+  },
+  {
+    "date": "2026-12-03 01:30",
+    "team": "gamefaceon",
+    "added": "Buddy Hield",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-03 00:06",
+    "team": "Neil😎",
+    "added": "Sam Merrill",
+    "dropped": "Matisse Thybulle"
+  },
+  {
+    "date": "2026-12-02 19:31",
+    "team": "Tree Planters",
+    "added": "Scoot Henderson",
+    "dropped": "Ja'Kobe Walter"
+  },
+  {
+    "date": "2026-12-02 15:29",
+    "team": "Strategist",
+    "added": "Ousmane Dieng",
+    "dropped": "Rui Hachimura"
+  },
+  {
+    "date": "2026-12-02 09:59",
+    "team": "Adobar91",
+    "added": "Joan Beringer",
+    "dropped": "Tristan da Silva"
+  },
+  {
+    "date": "2026-12-02 05:17",
+    "team": "Neil😎",
+    "added": "Jimmy Butler III",
+    "dropped": null
+  },
+  {
+    "date": "2026-12-02 05:17",
+    "team": "Neil😎",
+    "added": null,
+    "dropped": "Collin Gillespie"
+  },
+  {
+    "date": "2026-12-01 13:18",
+    "team": "Tree Planters",
+    "added": "Ja'Kobe Walter",
+    "dropped": "Kenrich Williams"
+  },
+  {
+    "date": "2026-12-01 11:58",
+    "team": "GWA₱o",
+    "added": null,
+    "dropped": "De'Andre Hunter"
+  },
+  {
+    "date": "2026-12-01 01:24",
+    "team": "Lakay xt16n",
+    "added": "Charles Bassey",
+    "dropped": "Mo Bamba"
+  },
+  {
+    "date": "2026-12-01 00:42",
+    "team": "Money Back Guaranteed",
+    "added": "Luguentz Dort",
+    "dropped": "Mikel Brown Jr."
+  },
+  {
+    "date": "2026-11-30 18:25",
+    "team": "Lakay xt16n",
+    "added": "Tre Jones",
+    "dropped": "Jalen Green"
+  },
+  {
+    "date": "2026-11-30 17:14",
+    "team": "Adobar91",
+    "added": "Tristan da Silva",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-30 14:37",
+    "team": "Money Back Guaranteed",
+    "added": "Grayson Allen",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-30 13:41",
+    "team": "Adobar91",
+    "added": null,
+    "dropped": "Jimmy Butler III"
+  },
+  {
+    "date": "2026-11-30 09:44",
+    "team": "Adobar91",
+    "added": "Mikal Bridges",
+    "dropped": "Landry Shamet"
+  },
+  {
+    "date": "2026-11-30 09:43",
+    "team": "Adobar91",
+    "added": "Jaylen Wells",
+    "dropped": "Cameron Johnson"
+  },
+  {
+    "date": "2026-11-30 09:13",
+    "team": "Philly in 3",
+    "added": "PJ Washington",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-30 01:26",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Buddy Hield"
+  },
+  {
+    "date": "2026-11-29 16:24",
+    "team": "Tree Planters",
+    "added": "Kenrich Williams",
+    "dropped": "Charles Bassey"
+  },
+  {
+    "date": "2026-11-28 16:53",
+    "team": "Jthrust",
+    "added": "Ryan Rollins",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-28 16:25",
+    "team": "LA Pampanga",
+    "added": "Kel'el Ware",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-28 04:39",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Justin Champagnie"
+  },
+  {
+    "date": "2026-11-28 01:19",
+    "team": "Money Back Guaranteed",
+    "added": "Buddy Hield",
+    "dropped": "Keldon Johnson"
+  },
+  {
+    "date": "2026-11-28 00:12",
+    "team": "Strategist",
+    "added": "Kelly Oubre Jr.",
+    "dropped": "Danny Wolf"
+  },
+  {
+    "date": "2026-11-27 15:39",
+    "team": "#WEMB-VP",
+    "added": "Jordan Poole",
+    "dropped": "Jared McCain"
+  },
+  {
+    "date": "2026-11-27 03:12",
+    "team": "Money Back Guaranteed",
+    "added": "Keldon Johnson",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-26 15:25",
+    "team": "Adobar91",
+    "added": "Klay Thompson",
+    "dropped": "Kevin Huerter"
+  },
+  {
+    "date": "2026-11-26 14:32",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Jalen Williams"
+  },
+  {
+    "date": "2026-11-26 08:53",
+    "team": "Money Back Guaranteed",
+    "added": "Justin Champagnie",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-26 08:53",
+    "team": "Money Back Guaranteed",
+    "added": "Jalen Williams",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-26 07:53",
+    "team": "Neil😎",
+    "added": "Alex Caruso",
+    "dropped": "Buddy Hield"
+  },
+  {
+    "date": "2026-11-25 19:39",
+    "team": "Lakay xt16n",
+    "added": "Terrence Shannon Jr.",
+    "dropped": "Brice Sensabaugh"
+  },
+  {
+    "date": "2026-11-25 15:35",
+    "team": "Philly in 3",
+    "added": "Mikel Brown Jr.",
+    "dropped": "Naji Marshall"
+  },
+  {
+    "date": "2026-11-25 15:35",
+    "team": "#WEMB-VP",
+    "added": "Jaime Jaquez Jr.",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-25 14:40",
+    "team": "Strategist",
+    "added": "Danny Wolf",
+    "dropped": "Caleb Martin"
+  },
+  {
+    "date": "2026-11-25 12:09",
+    "team": "Jthrust",
+    "added": "Kevin Porter Jr.",
+    "dropped": "Aaron Gordon"
+  },
+  {
+    "date": "2026-11-25 01:24",
+    "team": "Adobar91",
+    "added": "Jimmy Butler III",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-24 21:38",
+    "team": "Neil😎",
+    "added": "Buddy Hield",
+    "dropped": "Dean Wade"
+  },
+  {
+    "date": "2026-11-24 21:36",
+    "team": "Neil😎",
+    "added": "Collin Gillespie",
+    "dropped": "Bennett Stirtz"
+  },
+  {
+    "date": "2026-11-24 19:35",
+    "team": "#WEMB-VP",
+    "added": "RJ Barrett",
+    "dropped": "Dillon Brooks"
+  },
+  {
+    "date": "2026-11-24 18:24",
+    "team": "Jthrust",
+    "added": "Isaiah Joe",
+    "dropped": "Tre Jones"
+  },
+  {
+    "date": "2026-11-24 18:24",
+    "team": "Jthrust",
+    "added": null,
+    "dropped": "Kelly Oubre Jr."
+  },
+  {
+    "date": "2026-11-24 05:29",
+    "team": "Philly in 3",
+    "added": "John Collins",
+    "dropped": "Ryan Rollins"
+  },
+  {
+    "date": "2026-11-24 00:04",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Quentin Grimes"
+  },
+  {
+    "date": "2026-11-23 23:52",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Jaime Jaquez Jr."
+  },
+  {
+    "date": "2026-11-23 20:28",
+    "team": "Lakay xt16n",
+    "added": "Jalen Green",
+    "dropped": "Jimmy Butler III"
+  },
+  {
+    "date": "2026-11-23 10:12",
+    "team": "Adobar91",
+    "added": "Cameron Johnson",
+    "dropped": "Ziaire Williams"
+  },
+  {
+    "date": "2026-11-23 10:10",
+    "team": "Adobar91",
+    "added": "Landry Shamet",
+    "dropped": "Mikal Bridges"
+  },
+  {
+    "date": "2026-11-23 09:58",
+    "team": "Neil😎",
+    "added": "Bennett Stirtz",
+    "dropped": "Javon Small"
+  },
+  {
+    "date": "2026-11-23 08:10",
+    "team": "#WEMB-VP",
+    "added": "Dillon Brooks",
+    "dropped": "Klay Thompson"
+  },
+  {
+    "date": "2026-11-23 08:09",
+    "team": "#WEMB-VP",
+    "added": null,
+    "dropped": "Isaiah Stewart"
+  },
+  {
+    "date": "2026-11-23 06:55",
+    "team": "Philly in 3",
+    "added": "Keegan Murray",
+    "dropped": "Jaxson Hayes"
+  },
+  {
+    "date": "2026-11-23 01:27",
+    "team": "Lakay xt16n",
+    "added": "Paul Reed",
+    "dropped": "Tyrese Proctor"
+  },
+  {
+    "date": "2026-11-23 00:56",
+    "team": "GWA₱o",
+    "added": "De'Andre Hunter",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-23 00:01",
+    "team": "Lakay xt16n",
+    "added": "Duncan Robinson",
+    "dropped": "Nolan Traoré"
+  },
+  {
+    "date": "2026-11-22 16:33",
+    "team": "Tree Planters",
+    "added": "Charles Bassey",
+    "dropped": "Terrence Shannon Jr."
+  },
+  {
+    "date": "2026-11-22 15:42",
+    "team": "Philly in 3",
+    "added": "Jaxson Hayes",
+    "dropped": "Nic Claxton"
+  },
+  {
+    "date": "2026-11-22 11:49",
+    "team": "GWA₱o",
+    "added": null,
+    "dropped": "Max Strus"
+  },
+  {
+    "date": "2026-11-22 00:51",
+    "team": "Jthrust",
+    "added": "Tre Jones",
+    "dropped": "Kel'el Ware"
+  },
+  {
+    "date": "2026-11-21 15:16",
+    "team": "Strategist",
+    "added": "Caleb Martin",
+    "dropped": "Ja'Kobe Walter"
+  },
+  {
+    "date": "2026-11-21 15:12",
+    "team": "Philly in 3",
+    "added": "Naji Marshall",
+    "dropped": "Paul Reed"
+  },
+  {
+    "date": "2026-11-21 12:35",
+    "team": "GWA₱o",
+    "added": "Max Strus",
+    "dropped": "Dillon Brooks"
+  },
+  {
+    "date": "2026-11-20 14:37",
+    "team": "Strategist",
+    "added": "Ja'Kobe Walter",
+    "dropped": "Charles Bassey"
+  },
+  {
+    "date": "2026-11-20 01:29",
+    "team": "GWA₱o",
+    "added": "Dillon Brooks",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-20 01:28",
+    "team": "GWA₱o",
+    "added": null,
+    "dropped": "Keaton Wagler"
+  },
+  {
+    "date": "2026-11-19 15:29",
+    "team": "TribuWakwak",
+    "added": "Bones Hyland",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-19 14:58",
+    "team": "Strategist",
+    "added": "Charles Bassey",
+    "dropped": "RJ Barrett"
+  },
+  {
+    "date": "2026-11-19 11:42",
+    "team": "Philly in 3",
+    "added": "Ryan Rollins",
+    "dropped": "De'Anthony Melton"
+  },
+  {
+    "date": "2026-11-19 11:08",
+    "team": "Coach Carter's Bench Players",
+    "added": "Daniel Gafford",
+    "dropped": "Collin Gillespie"
+  },
+  {
+    "date": "2026-11-19 11:08",
+    "team": "Coach Carter's Bench Players",
+    "added": null,
+    "dropped": "Alex Caruso"
+  },
+  {
+    "date": "2026-11-19 09:20",
+    "team": "Jthrust",
+    "added": "Kel'el Ware",
+    "dropped": "Jordan Poole"
+  },
+  {
+    "date": "2026-11-18 21:45",
+    "team": "LA Pampanga",
+    "added": "Brayden Burries",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-18 04:01",
+    "team": "Adobar91",
+    "added": "Mikal Bridges",
+    "dropped": "Draymond Green"
+  },
+  {
+    "date": "2026-11-18 00:07",
+    "team": "Neil😎",
+    "added": "Javon Small",
+    "dropped": "Keldon Johnson"
+  },
+  {
+    "date": "2026-11-17 21:48",
+    "team": "Lakay xt16n",
+    "added": "Brice Sensabaugh",
+    "dropped": "Cameron Johnson"
+  },
+  {
+    "date": "2026-11-17 20:06",
+    "team": "Neil😎",
+    "added": "Dean Wade",
+    "dropped": "Duncan Robinson"
+  },
+  {
+    "date": "2026-11-17 18:27",
+    "team": "Lakay xt16n",
+    "added": "Nolan Traoré",
+    "dropped": "Aaron Wiggins"
+  },
+  {
+    "date": "2026-11-17 14:23",
+    "team": "Money Back Guaranteed",
+    "added": "Quentin Grimes",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-17 06:30",
+    "team": "GWA₱o",
+    "added": "Keaton Wagler",
+    "dropped": "Tari Eason"
+  },
+  {
+    "date": "2026-11-16 21:55",
+    "team": "Lakay xt16n",
+    "added": "Mo Bamba",
+    "dropped": "Daniel Gafford"
+  },
+  {
+    "date": "2026-11-16 20:44",
+    "team": "Neil😎",
+    "added": "Keldon Johnson",
+    "dropped": "Grayson Allen"
+  },
+  {
+    "date": "2026-11-16 19:59",
+    "team": "TribuWakwak",
+    "added": "Zach Edey",
+    "dropped": "John Collins"
+  },
+  {
+    "date": "2026-11-16 16:10",
+    "team": "Adobar91",
+    "added": "Kevin Huerter",
+    "dropped": "Sandro Mamukelashvili"
+  },
+  {
+    "date": "2026-11-16 16:10",
+    "team": "Adobar91",
+    "added": null,
+    "dropped": "Danny Wolf"
+  },
+  {
+    "date": "2026-11-16 15:48",
+    "team": "Philly in 3",
+    "added": "De'Anthony Melton",
+    "dropped": "Naji Marshall"
+  },
+  {
+    "date": "2026-11-16 14:47",
+    "team": "LA Pampanga",
+    "added": null,
+    "dropped": "Oso Ighodaro"
+  },
+  {
+    "date": "2026-11-16 13:58",
+    "team": "Money Back Guaranteed",
+    "added": null,
+    "dropped": "Bones Hyland"
+  },
+  {
+    "date": "2026-11-16 13:36",
+    "team": "Tree Planters",
+    "added": "Terrence Shannon Jr.",
+    "dropped": "Kel'el Ware"
+  },
+  {
+    "date": "2026-11-16 12:57",
+    "team": "Jthrust",
+    "added": "Jordan Poole",
+    "dropped": "Julian Champagnie"
+  },
+  {
+    "date": "2026-11-16 00:56",
+    "team": "GWA₱o",
+    "added": "Tari Eason",
+    "dropped": "PJ Washington"
+  },
+  {
+    "date": "2026-11-16 00:15",
+    "team": "Neil😎",
+    "added": "Matisse Thybulle",
+    "dropped": "Mikal Bridges"
+  },
+  {
+    "date": "2026-11-16 00:02",
+    "team": "Lakay xt16n",
+    "added": "Tyrese Proctor",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-15 14:59",
+    "team": "Tree Planters",
+    "added": "Kel'el Ware",
+    "dropped": "Jaylon Tyson"
+  },
+  {
+    "date": "2026-11-15 14:53",
+    "team": "Strategist",
+    "added": "Jakob Poeltl",
+    "dropped": "Meleek Thomas"
+  },
+  {
+    "date": "2026-11-15 12:39",
+    "team": "Adobar91",
+    "added": "Danny Wolf",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-15 09:49",
+    "team": "Neil😎",
+    "added": "Mikal Bridges",
+    "dropped": "Kyle Kuzma"
+  },
+  {
+    "date": "2026-11-15 00:31",
+    "team": "Jthrust",
+    "added": "Kelly Oubre Jr.",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-14 16:22",
+    "team": "#WEMB-VP",
+    "added": "Klay Thompson",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-14 16:20",
+    "team": "#WEMB-VP",
+    "added": "Isaiah Stewart",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-14 15:05",
+    "team": "Money Back Guaranteed",
+    "added": "Cam Spencer",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-14 14:28",
+    "team": "Tree Planters",
+    "added": "Jaylon Tyson",
+    "dropped": "Dylan Cardwell"
+  },
+  {
+    "date": "2026-11-14 11:54",
+    "team": "Money Back Guaranteed",
+    "added": "Bones Hyland",
+    "dropped": null
+  },
+  {
+    "date": "2026-11-13 19:40",
+    "team": "Tree Planters",
+    "added": "Dylan Cardwell",
+    "dropped": "Jakob Poeltl"
+  },
+  {
+    "date": "2026-11-13 17:39",
+    "team": "Philly in 3",
+    "added": "Naji Marshall",
+    "dropped": "Ryan Dunn"
+  },
+  {
+    "date": "2026-11-13 07:11",
+    "team": "Strategist",
+    "added": "Meleek Thomas",
+    "dropped": "Jamal Shead"
+  },
+  {
+    "date": "2026-11-12 20:18",
+    "team": "Adobar91",
+    "added": "Draymond Green",
+    "dropped": "Tari Eason"
+  },
+  {
+    "date": "2026-11-12 10:24",
+    "team": "Philly in 3",
+    "added": "Paul Reed",
+    "dropped": "Brayden Burries"
+  },
+  {
+    "date": "2026-11-12 05:54",
+    "team": "Adobar91",
+    "added": "Sandro Mamukelashvili",
+    "dropped": "Jaxson Hayes"
+  },
+  {
+    "date": "2026-11-12 02:22",
+    "team": "Lakay xt16n",
+    "added": "Andrew Wiggins",
+    "dropped": "Ryan Rollins"
+  },
+  {
+    "date": "2026-11-12 02:22",
+    "team": "#WEMB-VP",
+    "added": "CJ McCollum",
+    "dropped": "Mikal Bridges"
+  },
   {
     "date": "2026-11-11 09:17",
     "team": "Strategist",
@@ -43,7 +1091,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-11-10 11:37",
-    "team": "Neil",
+    "team": "Neil😎",
     "added": "Grayson Allen",
     "dropped": "CJ McCollum"
   },
@@ -457,7 +1505,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-27 18:51",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Terrence Shannon Jr.",
     "dropped": "Jerami Grant"
   },
@@ -475,7 +1523,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-27 08:54",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Jrue Holiday",
     "dropped": null
   },
@@ -511,7 +1559,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-26 16:17",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": null,
     "dropped": "Cason Wallace"
   },
@@ -565,19 +1613,19 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-26 00:16",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Jalen Smith",
     "dropped": null
   },
   {
     "date": "2026-10-26 00:12",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Kyle Kuzma",
     "dropped": "Rui Hachimura"
   },
   {
     "date": "2026-10-26 00:09",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": null,
     "dropped": "Adem Bona"
   },
@@ -595,7 +1643,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-25 13:13",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Adem Bona",
     "dropped": null
   },
@@ -619,7 +1667,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-24 17:01",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Andrew Wiggins",
     "dropped": "Draymond Green"
   },
@@ -739,7 +1787,7 @@ window.leagueTransactions=[
   },
   {
     "date": "2026-10-21 00:35",
-    "team": "Neil’s Swell Team",
+    "team": "Neil😎",
     "added": "Draymond Green",
     "dropped": "AJ Dybantsa"
   },
@@ -842,6 +1890,58 @@ window.leagueTransactions=[
 ];
 window.leagueTrades=[
   {
+    "date": "2026-12-12 00:56",
+    "teamA": "Philly in 3",
+    "teamB": "Adobar91",
+    "teamA_sends": [
+      "Amen Thompson",
+      "Jarrett Allen"
+    ],
+    "teamB_sends": [
+      "Jalen Duren",
+      "Dyson Daniels",
+      "LaMelo Ball"
+    ]
+  },
+  {
+    "date": "2026-11-30 01:26",
+    "teamA": "Money Back Guaranteed",
+    "teamB": "Philly in 3",
+    "teamA_sends": [
+      "Jarrett Allen",
+      "Brandin Podziemski"
+    ],
+    "teamB_sends": [
+      "John Collins",
+      "Mikel Brown Jr.",
+      "Lauri Markkanen"
+    ]
+  },
+  {
+    "date": "2026-11-17 02:06",
+    "teamA": "GWA₱o",
+    "teamB": "Tree Planters",
+    "teamA_sends": [
+      "Kyrie Irving",
+      "Wendell Carter Jr."
+    ],
+    "teamB_sends": [
+      "Julius Randle",
+      "Josh Giddey"
+    ]
+  },
+  {
+    "date": "2026-11-13 02:23",
+    "teamA": "Tree Planters",
+    "teamB": "Jthrust",
+    "teamA_sends": [
+      "Nickeil Alexander-Walker"
+    ],
+    "teamB_sends": [
+      "Josh Giddey"
+    ]
+  },
+  {
     "date": "2026-11-05 02:21",
     "teamA": "LA Pampanga",
     "teamB": "Money Back Guaranteed",
@@ -864,5 +1964,20 @@ window.leagueTrades=[
     "teamB_sends": [
       "Matas Buzelis"
     ]
+  }
+];
+window.leagueVetoedTrades=[
+  {
+    "date": "2026-11-18 20:11",
+    "teamA": "Neil😎",
+    "teamB": "Philly in 3",
+    "teamA_sends": [
+      "Christian Braun"
+    ],
+    "teamB_sends": [
+      "Toumani Camara",
+      "Paul Reed"
+    ],
+    "status": "vetoed"
   }
 ];

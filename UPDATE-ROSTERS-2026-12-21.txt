@@ -1,0 +1,50 @@
+The 604 League — team rosters update (December 21, 2026)
+=========================================================
+
+WHAT CHANGED
+- Teams page now shows CURRENT rosters as of December 21, 2026 (Yahoo),
+  for all 14 teams (163 players), grouped Starters (PG/SG/SF/PF/C/Util),
+  Bench and Injured list, with NBA team, positions and O/Q status badges.
+  "Current roster · Dec 21, 2026" is the default view; the original draft
+  roster is still available in the same dropdown.
+- Team names are the current ones everywhere on the page (Neil😎,
+  Coach Carter's Bench Players); each team heading shows its logo and its
+  record through Week 8.
+- The old Week 3/Week 4 standings snapshot at the top of the Teams page is
+  replaced with the standings after Week 8 (Tree Planters 41–30–1 leads).
+- New file rosters-data.js holds the roster data (window.leagueRosters),
+  so future roster updates only need that one file replaced.
+
+WHY transactions-data.js AND season-data.js ARE INCLUDED AGAIN
+The Dec 21 package pages and league.css uploaded fine, but the live
+transactions-data.js is still the old 140-entry base file (that one file
+missed the upload), so live Transactions / Trades / Player History still
+end Nov 11. This package includes the consolidated transactions-data.js
+(314 transactions through Dec 21, 6 completed trades + 1 vetoed) and
+season-data.js again, so this single upload fixes everything.
+
+FILES IN THIS PACKAGE (5)
+- teams.html
+- rosters-data.js            (new)
+- transactions-data.js       (re-upload — see above)
+- season-data.js             (re-upload — see above)
+- UPDATE-ROSTERS-2026-12-21.txt (this file)
+
+UPLOAD STEPS
+1. Unzip this package.
+2. In the GitHub repo cadrenz-rc/604-fantasy-basketball, go to
+   Add file → Upload files.
+3. Drag in all 5 files at the top level (repo root) with their exact
+   filenames — same-named files replace the old ones. Do not upload
+   the zip itself.
+4. Commit (suggested message: "Current rosters Dec 21 + consolidated
+   transaction data").
+5. Wait about a minute for GitHub Pages to redeploy, then hard-refresh.
+   Check: Teams page shows current rosters (Strategist's C is
+   Robert Williams III); Transactions page latest entry is Dec 21.
+
+LIMITS
+- Rosters are a December 21, 2026 snapshot; slots are that day's lineup.
+  Adds/drops/trades after Dec 21 are not reflected until the next update.
+  Check Yahoo for live ownership.
+- Player statuses (O/Q) are as shown on Yahoo on Dec 21.
