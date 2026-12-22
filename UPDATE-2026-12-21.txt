@@ -1,0 +1,71 @@
+THE 604 LEAGUE — SITE UPDATE, DECEMBER 21, 2026
+================================================
+
+WHAT CHANGED
+- Transactions updated from Yahoo league 4982 through December 21, 2026:
+  314 recorded add/drop events (was 236), 6 completed trades (was 5, adds the
+  December 12 Philly in 3 / Adobar91 trade), 1 vetoed trade. All times Pacific.
+- One data file: transactions-data.js now holds every transaction, trade and the
+  vetoed trade (window.leagueDataUpdated = "2026-12-21"). Pages no longer load
+  nov13-updates.js or recent-moves.js (daily-awards.html still loads
+  nov13-updates.js because it contains the November 12-15 daily awards).
+  The old files can stay in the repo; nothing references recent-moves.js.
+- Team name cleanup: "Neil" / "Neil's Swell Team" are now "Neil😎" everywhere in
+  the transaction data, so Player History lists exactly 14 teams.
+- Homepage now leads with Week 8 final results, Week 9 pairings (Dec 21-27, no
+  live scores), top-3 standings after Week 8, Week 7 finals, and the latest
+  8 transactions as of December 21.
+- Standings page: full 14-team table through Week 8 with win %, Week 8 finals,
+  Week 7 and Week 6 archived below.
+- Matchups page: Week 9 pairings with records, Week 8 finals, Week 7/6 archived.
+- Transactions page: grouped by date, All / Pickups / Drops filter chips, search,
+  manager filter, completed trades (6) and vetoed trade (1).
+- Trade Centre: completed feed now shows all 6 trades; placeholder text removed;
+  member board and login unchanged.
+- One navigation everywhere: Home, Standings, Matchups, Teams, Transactions,
+  Trades, Awards. Page titles unified to "| The 604 League". The floating
+  League Merch pill was removed (merch links remain in the homepage card and
+  page footers). New shared league.css fixes mobile nav wrapping and table fit.
+- season-data.js: added week7, week8, standings through Week 8, asOf 2026-12-21.
+
+FILES IN THIS UPDATE (20)
+- analysis.html
+- daily-awards.html
+- draft-board.html
+- index.html
+- league.css
+- matchup-previews.html
+- player-history.html
+- post-draft-report.html
+- power-rankings.html
+- scoring-categories.html
+- season-data.js
+- smack-talk.html
+- standings.html
+- teams.html
+- trade-centre.html
+- transactions-data.js
+- transactions.html
+- week4-archive.html
+- weekly-recaps.html
+- UPDATE-2026-12-21.txt
+
+HOW TO UPLOAD
+1. Unzip 604-league-update-2026-12-21.zip.
+2. In the GitHub repo (cadrenz-rc/604-fantasy-basketball), go to
+   Add file -> Upload files.
+3. Drag in ALL the unzipped files at once. They must land in the repo root with
+   exactly these filenames, replacing the same-named files already there.
+   Do not upload the zip itself.
+4. Commit (suggested message: "Update transactions through Dec 21, Week 8
+   results, unified nav/layout").
+5. Wait a minute for GitHub Pages to redeploy, then hard-refresh the site and
+   check the homepage shows Week 8 and Recent transactions as of December 21.
+
+KNOWN LIMITS
+- Teams page rosters/standings are still the Week 4 snapshot (labelled on the
+  page); only its transaction log is current to December 21, 2026.
+- Daily awards remain paused as of November 30, 2026; archive only.
+- No live Week 9 scores are shown; pairings only.
+- Power Rankings, Weekly Recaps, Analysis and similar pages are archive
+  editions from earlier in the season (labelled where needed).

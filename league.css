@@ -1,0 +1,30 @@
+/* The 604 League — shared layout fixes, December 21, 2026.
+   Loaded after each page's inline styles so these rules win. */
+#floating-merch{display:none!important}
+header .league-nav{display:flex;flex-wrap:wrap;gap:7px;overflow:visible;width:auto}
+header .league-nav a{color:#edf3ff;border:1px solid #456081;border-radius:9px;text-decoration:none;
+  padding:9px 12px;font-size:12px;font-weight:750;white-space:nowrap;background:transparent}
+header .league-nav a:hover{border-color:#fcd116}
+header .league-nav a.active{background:#fcd116;color:#071427}
+.archive-stamp{max-width:1200px;margin:14px auto 0;padding:10px 16px;border-left:3px solid #fcd116;
+  background:#182d4c;color:#c5d5eb;font-size:13px;line-height:1.6}
+.date-heading{margin:22px 0 4px;padding-bottom:6px;border-bottom:2px solid #fcd116;
+  color:#ffe37e;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border:1px solid #54769d;background:transparent;color:#e5f1ff;border-radius:999px;
+  padding:8px 16px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.chip.active{background:#fcd116;color:#071427;border-color:#fcd116}
+.controls input,.controls select{max-width:100%}
+.pairings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin:14px 0}
+.pairing{background:#102746;border:1px solid #3d5b80;border-radius:12px;padding:13px;font-size:13px;line-height:1.6}
+.pairing b{font-size:14px}
+.pairing .rec{color:#a9bdd7}
+@media(max-width:750px){
+  header .league-nav{width:100%;flex-wrap:wrap;overflow:visible}
+  header .league-nav a{padding:8px 10px;font-size:12px}
+  .tablewrap{overflow-x:visible}
+  table{min-width:0!important;width:100%}
+  th,td{padding:9px 7px;font-size:12px;overflow-wrap:anywhere}
+  .controls input,.controls select{min-width:0;flex:1 1 150px}
+  .archive-stamp{margin:10px 16px 0}
+}
